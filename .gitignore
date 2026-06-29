@@ -1,0 +1,15 @@
+# State (NEVER commit — contains certificates and passwords in plaintext)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Lock-info files
+.terraform/
+.terraform.lock.hcl
+
+# Variable files with secrets
+terraform.tfvars
+*.auto.tfvars
+
+# Generated lambda zips
+build/
